@@ -19,7 +19,7 @@ Source by: Chicken Gun Community
 
 ## Requirements
 
-- Unity 2019.4 (recommended)  
+- Unity 2022.4 (recommended)  
 - Windows 10 or higher  
 - PC supporting OpenGL or DirectX  
 
